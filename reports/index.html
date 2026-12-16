@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PDF Reports & Research Papers | Sahara Sentinel</title>
+
+  <meta name="description" content="Download Sahara Sentinel research papers, economic intelligence reports, investment briefings and regional development analysis covering North Africa, the Sahara and the Sahel.">
+
+  <meta name="author" content="Sahara Sentinel">
+  <meta name="theme-color" content="#17191A">
+
+  <link rel="canonical" href="https://saharasentinel.github.io/reports/">
+
+  <style>
+    :root {
+      --bg: #17191A;
+      --panel: #222523;
+      --panel-light: #292B29;
+      --gold: #A77D3F;
+      --sand: #D0AC70;
+      --white: #F1F0EA;
+      --muted: #A5A59E;
+      --border: rgba(208,172,112,.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(90%, 1100px);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: var(--sand);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 9px;
+      color: var(--muted);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 13px;
+      color: #C7C5BD;
+    }
+
+    nav a:hover {
+      color: var(--sand);
+    }
+
+    .hero {
+      padding: 75px 0 60px;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(ellipse at 85% 20%, rgba(167,125,63,.12), transparent 45%),
+        linear-gradient(135deg, #17191A, #20231F);
+    }
+
+    .eyebrow {
+      color: var(--sand);
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.15;
+      margin-bottom: 17px;
+    }
+
+    .intro {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .section {
+      padding: 55px 0 80px;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      font-size: 23px;
+      margin-bottom: 6px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .library-note {
+      border: 1px solid var(--border);
+      background: var(--panel);
+      padding: 35px 25px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .pdf-symbol {
+      width: 54px;
+      height: 64px;
+      border: 1px solid var(--gold);
+      color: var(--sand);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 18px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .library-note h2 {
+      color: var(--sand);
+      font-size: 19px;
+      margin-bottom: 9px;
+    }
+
+    .library-note p {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 540px;
+      margin: auto;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .category {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 21px;
+    }
+
+    .category h3 {
+      color: var(--sand);
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .category p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .instructions {
+      margin-top: 45px;
+      padding: 24px;
+      border-left: 2px solid var(--gold);
+      background: var(--panel);
+    }
+
+    .instructions h3 {
+      font-size: 15px;
+      margin-bottom: 9px;
+    }
+
+    .instructions p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 30px;
+      color: var(--sand);
+      font-size: 13px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 27px 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    @media(max-width: 650px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 55px 0 45px;
+      }
+
+      .categories {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width: 420px) {
+      .categories {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+
+    <a href="/" class="brand">
+      SAHARA SENTINEL
+      <small>RESEARCH & INTELLIGENCE</small>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/research/index.html">Research</a>
+      <a href="/reports/index.html">PDF Reports</a>
+      <a href="/#about">About</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+
+      <div class="eyebrow">Research Documents & Publications</div>
+
+      <h1>Reports & Research Papers</h1>
+
+      <p class="intro">
+        Access Sahara Sentinel's research documents,
+        economic intelligence reports, investment briefings
+        and regional development publications. Reports
+        are provided in downloadable PDF format.
+      </p>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Publication Library</div>
+        <h2>Downloadable Research</h2>
+        <p>
+          Browse reports by subject and research area.
+        </p>
+      </div>
+
+      <div class="library-note">
+
+        <div class="pdf-symbol">PDF</div>
+
+        <h2>Research Library Coming Soon</h2>
+
+        <p>
+          Sahara Sentinel reports and research papers
+          will be made available here as downloadable
+          PDF publications.
+        </p>
+
+      </div>
+
+      <div class="section-heading">
+        <h2>Report Categories</h2>
+        <p>
+          Subject areas covered by the publication library.
+        </p>
+      </div>
+
+      <div class="categories">
+
+        <article class="category">
+          <h3>Energy & Resources</h3>
+          <p>Oil, gas, mining and renewable energy reports.</p>
+        </article>
+
+        <article class="category">
+          <h3>Infrastructure</h3>
+          <p>Ports, transport, logistics and major projects.</p>
+        </article>
+
+        <article class="category">
+          <h3>Industry & Manufacturing</h3>
+          <p>Industrial capacity and manufacturing analysis.</p>
+        </article>
+
+        <article class="category">
+          <h3>Agriculture & Food</h3>
+          <p>Food security and agricultural development.</p>
+        </article>
+
+        <article class="category">
+          <h3>Water & Healthcare</h3>
+          <p>Water infrastructure and essential services.</p>
+        </article>
+
+        <article class="category">
+          <h3>Trade & Investment</h3>
+          <p>Regional commerce, capital and investment.</p>
+        </article>
+
+      </div>
+
+      <div class="instructions">
+
+        <h3>About the documents</h3>
+
+        <p>
+          Each report will include its publication title,
+          date, subject category, geographical coverage
+          and a direct PDF download link. Where applicable,
+          source references and reporting periods will
+          be included in the document.
+        </p>
+
+      </div>
+
+      <a href="/" class="back">← Return to homepage</a>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    SAHARA SENTINEL · INDEPENDENT RESEARCH & INTELLIGENCE
+  </div>
+</footer>
+
+</body>
+</html>

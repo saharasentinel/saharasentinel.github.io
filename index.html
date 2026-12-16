@@ -193,6 +193,7 @@
       padding: 35px;
       text-align: center;
     }
+    
 
     .publication-placeholder h3 {
       color: var(--sand);
@@ -204,6 +205,64 @@
       color: var(--muted);
       font-size: 13px;
     }
+    .publication-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.publication-category {
+  color: var(--sand);
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.publication-card h3 {
+  font-size: 23px;
+  line-height: 1.35;
+  max-width: 750px;
+}
+
+.publication-description {
+  color: #B8B8B0;
+  font-size: 14px;
+  max-width: 760px;
+}
+
+.publication-details {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.publication-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.publication-actions .button-outline {
+  margin-left: 0;
+}
+
+.publication-archive-link {
+  color: var(--sand);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+.publication-archive-link:hover {
+  color: var(--white);
+}
 
     .topics-grid {
       display: grid;
@@ -378,13 +437,51 @@
           </p>
         </div>
 
-        <div class="publication-placeholder">
-          <h3>Research publications are being prepared.</h3>
-          <p>
-            New articles and downloadable research reports
-            will appear here.
-          </p>
-        </div>
+     <article class="publication-card">
+
+  <div class="publication-category">
+    Industry & Manufacturing · Libya
+  </div>
+
+  <h3>
+    Libya's Steel Imports Reveal Where Domestic Manufacturing Can Grow
+  </h3>
+
+  <p class="publication-description">
+    An analysis of Libya's iron and steel imports, domestic steelmaking
+    capacity and the opportunities for downstream manufacturing and
+    industrial supply chains.
+  </p>
+
+  <div class="publication-details">
+    PUBLISHED 16 DECEMBER 2026 &nbsp; | &nbsp; RESEARCH REPORT &nbsp; | &nbsp; PDF
+  </div>
+
+  <div class="publication-actions">
+    <a
+      href="https://saharasentinel.github.io/pdfs/libya-steel-imports-domestic-manufacturing.pdf"
+      class="button"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Read PDF Report
+    </a>
+
+    <a
+      href="https://saharasentinel.substack.com/p/libya-steel-imports-domestic-manufacturing"
+      class="button button-outline"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Original Article
+    </a>
+  </div>
+
+  <a href="/research/index.html" class="publication-archive-link">
+    Explore Research Archive →
+  </a>
+
+</article>
 
       </div>
     </section>

@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sahara Sentinel | Economic Research & Intelligence</title>
+
+  <meta name="description" content="Independent, evidence-led research and analysis covering economic development, infrastructure, industry, energy and investment across the Sahara, North Africa and the Sahel.">
+
+  <meta name="author" content="Sahara Sentinel">
+  <meta name="theme-color" content="#17191A">
+
+  <link rel="canonical" href="https://saharasentinel.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sahara Sentinel | Economic Research & Intelligence">
+  <meta property="og:description" content="Independent research and economic intelligence across the Sahara, North Africa and the Sahel.">
+  <meta property="og:url" content="https://saharasentinel.github.io/">
+
+  <style>
+    :root {
+      --bg: #17191A;
+      --panel: #222523;
+      --panel-light: #292B29;
+      --gold: #A77D3F;
+      --sand: #D0AC70;
+      --white: #F1F0EA;
+      --muted: #A5A59E;
+      --border: rgba(208,172,112,0.25);
+      --width: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(90%, var(--width));
+      margin: auto;
+    }
+
+    .top-line {
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--sand), transparent);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--sand);
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: 2.4px;
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #C7C5BD;
+      font-size: 13px;
+      transition: color .2s;
+    }
+
+    nav a:hover {
+      color: var(--sand);
+    }
+
+    .hero {
+      padding: 105px 0 95px;
+      background:
+        radial-gradient(ellipse at 85% 20%, rgba(167,125,63,.13), transparent 45%),
+        linear-gradient(135deg, #17191A, #20231F);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      color: var(--sand);
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 23px;
+    }
+
+    .hero h1 {
+      max-width: 850px;
+      font-size: clamp(36px, 6vw, 67px);
+      line-height: 1.12;
+      letter-spacing: -1.8px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      color: var(--sand);
+    }
+
+    .hero-description {
+      max-width: 680px;
+      color: #B8B8B0;
+      font-size: 17px;
+      margin-bottom: 34px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 23px;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      border: 1px solid var(--gold);
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--sand);
+    }
+
+    .button-outline {
+      margin-left: 10px;
+      background: transparent;
+      border-color: var(--border);
+    }
+
+    .section {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-heading {
+      margin-bottom: 32px;
+    }
+
+    .section-heading h2 {
+      font-size: 27px;
+      margin-bottom: 7px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .publication-placeholder {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 35px;
+      text-align: center;
+    }
+
+    .publication-placeholder h3 {
+      color: var(--sand);
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .publication-placeholder p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .topic {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 23px;
+      min-height: 115px;
+      transition: border-color .2s, background .2s;
+    }
+
+    .topic:hover {
+      border-color: var(--sand);
+      background: var(--panel-light);
+    }
+
+    .topic h3 {
+      font-size: 15px;
+      margin-bottom: 5px;
+      color: var(--sand);
+    }
+
+    .topic p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .about-content {
+      max-width: 800px;
+      color: #C5C4BD;
+      font-size: 15px;
+    }
+
+    .about-content p {
+      margin-bottom: 17px;
+    }
+
+    footer {
+      padding: 35px 0;
+      background: #121413;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      color: var(--sand);
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .footer-note {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    @media (max-width: 700px) {
+      .navbar {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .hero-description {
+        font-size: 15px;
+      }
+
+      .topics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section {
+        padding: 55px 0;
+      }
+
+      .publication-placeholder {
+        padding: 25px 15px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .topics-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .button-outline {
+        margin: 12px 0 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-line"></div>
+
+  <header>
+    <div class="container navbar">
+
+      <a href="/" class="brand">
+        SAHARA SENTINEL
+        <small>RESEARCH & INTELLIGENCE</small>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#topics">Topics</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+
+        <div class="eyebrow">
+          Independent Regional Economic Research
+        </div>
+
+        <h1>
+          Understanding Development Across
+          <span>the Sahara and Sahel.</span>
+        </h1>
+
+        <p class="hero-description">
+          Sahara Sentinel is an independent research and analysis
+          platform examining economic development, infrastructure,
+          industry, energy and investment across North Africa,
+          the Sahara and the Sahel.
+        </p>
+
+        <a href="#research" class="button">
+          Explore Research
+        </a>
+
+        <a href="#topics" class="button button-outline">
+          Browse Topics
+        </a>
+
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Publications</div>
+          <h2>Latest Research</h2>
+          <p>
+            Research articles, regional analysis and economic briefings.
+          </p>
+        </div>
+
+        <div class="publication-placeholder">
+          <h3>Research publications are being prepared.</h3>
+          <p>
+            New articles and downloadable research reports
+            will appear here.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="topics">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Areas of Coverage</div>
+          <h2>Research Topics</h2>
+          <p>
+            Economic sectors and development issues across the region.
+          </p>
+        </div>
+
+        <div class="topics-grid">
+
+          <article class="topic">
+            <h3>Energy & Resources</h3>
+            <p>Oil, gas, mining and renewable energy.</p>
+          </article>
+
+          <article class="topic">
+            <h3>Infrastructure</h3>
+            <p>Transport, ports, logistics and connectivity.</p>
+          </article>
+
+          <article class="topic">
+            <h3>Industry & Manufacturing</h3>
+            <p>Industrial development and production.</p>
+          </article>
+
+          <article class="topic">
+            <h3>Agriculture & Food</h3>
+            <p>Food security, farming and processing.</p>
+          </article>
+
+          <article class="topic">
+            <h3>Water & Healthcare</h3>
+            <p>Water resources and essential services.</p>
+          </article>
+
+          <article class="topic">
+            <h3>Technology & Investment</h3>
+            <p>Digital infrastructure, capital and business.</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">About the Publication</div>
+          <h2>About Sahara Sentinel</h2>
+        </div>
+
+        <div class="about-content">
+
+          <p>
+            Sahara Sentinel is an independent, evidence-led research
+            and analysis platform focused on economic development
+            across the Sahara, North Africa and the Sahel.
+          </p>
+
+          <p>
+            Its coverage examines infrastructure, industrial
+            development, energy, natural resources, agriculture,
+            food security, water, technology and regional investment.
+          </p>
+
+          <p>
+            The publication prioritizes factual accuracy,
+            transparent sourcing and analysis grounded in
+            verifiable information.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-content">
+
+      <div>
+        <div class="footer-brand">SAHARA SENTINEL</div>
+        <div class="footer-note">
+          Independent Research & Economic Intelligence
+        </div>
+      </div>
+
+      <div class="footer-note">
+        © 2026 Sahara Sentinel. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

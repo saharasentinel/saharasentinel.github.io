@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research & Publications | Sahara Sentinel</title>
+  <meta name="description" content="Explore Sahara Sentinel research and analysis on economic development, infrastructure, energy, industry and investment across North Africa, the Sahara and the Sahel.">
+  <link rel="canonical" href="https://saharasentinel.github.io/research/">
+  <meta name="theme-color" content="#17191A">
+
+  <style>
+    :root {
+      --bg:#17191A;
+      --panel:#222523;
+      --gold:#A77D3F;
+      --sand:#D0AC70;
+      --white:#F1F0EA;
+      --muted:#A5A59E;
+      --border:rgba(208,172,112,.25);
+    }
+
+    * {box-sizing:border-box;margin:0;padding:0}
+
+    body {
+      background:var(--bg);
+      color:var(--white);
+      font-family:Arial,Helvetica,sans-serif;
+      line-height:1.7;
+    }
+
+    a {color:inherit;text-decoration:none}
+
+    .container {width:min(90%,1100px);margin:auto}
+
+    header {
+      border-bottom:1px solid var(--border);
+      padding:20px 0;
+    }
+
+    .nav {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .brand {
+      color:var(--sand);
+      font-weight:800;
+      font-size:21px;
+      letter-spacing:1px;
+    }
+
+    .brand small {
+      display:block;
+      font-size:9px;
+      color:var(--muted);
+      letter-spacing:2px;
+    }
+
+    nav {display:flex;gap:22px;flex-wrap:wrap}
+    nav a {font-size:13px;color:#C7C5BD}
+    nav a:hover {color:var(--sand)}
+
+    .hero {padding:75px 0 55px}
+
+    .eyebrow {
+      color:var(--sand);
+      font-size:10px;
+      letter-spacing:2.5px;
+      font-weight:bold;
+      margin-bottom:15px;
+      text-transform:uppercase;
+    }
+
+    h1 {
+      font-size:clamp(34px,5vw,52px);
+      line-height:1.15;
+      margin-bottom:17px;
+    }
+
+    .intro {color:var(--muted);max-width:680px;font-size:15px}
+
+    .section {padding:35px 0 75px}
+
+    .section-title {
+      font-size:22px;
+      margin-bottom:20px;
+    }
+
+    .filters {
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-bottom:30px;
+    }
+
+    .filter {
+      border:1px solid var(--border);
+      padding:8px 14px;
+      font-size:11px;
+      color:var(--sand);
+      background:transparent;
+    }
+
+    .filter.active {
+      background:var(--gold);
+      color:white;
+    }
+
+    .empty {
+      border:1px solid var(--border);
+      background:var(--panel);
+      padding:45px 25px;
+      text-align:center;
+    }
+
+    .empty h2 {
+      color:var(--sand);
+      font-size:18px;
+      margin-bottom:10px;
+    }
+
+    .empty p {
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .back {
+      display:inline-block;
+      margin-top:25px;
+      color:var(--sand);
+      font-size:13px;
+    }
+
+    footer {
+      border-top:1px solid var(--border);
+      padding:25px 0;
+      color:var(--muted);
+      font-size:11px;
+    }
+
+    @media(max-width:600px) {
+      .nav {align-items:flex-start;flex-direction:column}
+      nav {gap:15px}
+      .hero {padding:55px 0 35px}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="/" class="brand">
+      SAHARA SENTINEL
+      <small>RESEARCH & INTELLIGENCE</small>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/research/">Research</a>
+      <a href="/reports/">PDF Reports</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Research & Publications</div>
+
+      <h1>Research and Analysis</h1>
+
+      <p class="intro">
+        Independent research covering economic development,
+        infrastructure, industry, energy, natural resources
+        and investment across the Sahara, North Africa
+        and the Sahel.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <h2 class="section-title">Browse Research</h2>
+
+      <div class="filters">
+        <span class="filter active">All Research</span>
+        <span class="filter">Energy</span>
+        <span class="filter">Infrastructure</span>
+        <span class="filter">Industry</span>
+        <span class="filter">Agriculture</span>
+        <span class="filter">Investment</span>
+      </div>
+
+      <div class="empty">
+        <h2>Publications Coming Soon</h2>
+        <p>
+          Sahara Sentinel research articles and regional
+          analysis will be published here.
+        </p>
+      </div>
+
+      <a href="/" class="back">← Return to homepage</a>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    SAHARA SENTINEL · INDEPENDENT RESEARCH & INTELLIGENCE
+  </div>
+</footer>
+
+</body>
+</html>
